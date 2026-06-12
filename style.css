@@ -87,6 +87,13 @@ h1, h2, h3, h4, h5 { font-family: 'Playfair Display', serif; color: var(--deep-b
 .section-header h2 { font-size: 2.1rem; }
 .section-divider { width: 50px; height: 2px; background: var(--copper); margin: 1rem auto 0; }
 
+/* ── Section header dark modifier ── */
+.section-header--dark .eyebrow { color: var(--copper); }
+.section-header--dark h2 { color: var(--off-white); }
+
+/* ── Editorial section (dark carousel wrapper) ── */
+.editorial-section { background-color: var(--deep-brown); padding: 5rem 0; }
+
 /* ── Whisky card (collection) ── */
 .whisky-card {
   background: var(--off-white); border: 1px solid var(--border-warm); border-radius: 4px;
@@ -108,8 +115,12 @@ h1, h2, h3, h4, h5 { font-family: 'Playfair Display', serif; color: var(--deep-b
 }
 .tasting-teaser { font-style: italic; font-size: 0.85rem; color: var(--saddle); margin: 0.75rem 0; }
 
+/* ── Feature image (BOTM and similar large product images) ── */
+.feature-img { width: 100%; height: 480px; object-fit: cover; border-radius: 4px; box-shadow: 0 20px 60px rgba(44,24,16,0.2); }
+
 /* ── Bottle of the month ── */
 .botm-section { background: var(--off-white); padding: 5rem 0; }
+.botm-section p { color: var(--saddle); }
 
 /* ── Ethos strip ── */
 .ethos-strip { background-color: var(--copper); padding: 4.5rem 0; color: var(--off-white); }
@@ -213,6 +224,8 @@ h1, h2, h3, h4, h5 { font-family: 'Playfair Display', serif; color: var(--deep-b
 .footer-links { list-style: none; padding: 0; }
 .footer-links li { margin-bottom: 0.4rem; }
 .footer-bottom { border-top: 1px solid rgba(255,248,240,0.1); margin-top: 2rem; padding-top: 1rem; text-align: center; }
+.footer-bottom p { margin: 0; }
+.footer-disclaimer { font-size: 0.78rem; color: rgba(255,248,240,0.45); }
 
 /* ── Responsive ── */
 @media (max-width: 767px) {
