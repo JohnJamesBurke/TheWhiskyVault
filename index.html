@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Whisky Vault — Liquid History in a Glass</title>
+
+  <!-- Bootstrap 5.3.3 -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+    crossorigin="anonymous"
+  />
+
+  <!-- Bootstrap Icons 1.11.3 -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+  />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Lato:wght@300;400;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Site styles -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════════
+       STICKY NAVBAR
+  ══════════════════════════════════════════ -->
+  <nav class="navbar navbar-expand-lg navbar-whisky sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">THE WHISKY VAULT</a>
+
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navMenu"
+        aria-controls="navMenu"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="collection.html">The Collection</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="distilling.html">The Art of Distilling</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="tasting.html">Tasting Notes</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="rare.html">Rare &amp; Collectable</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+  <!-- ══════════════════════════════════════════
+       HERO SECTION
+  ══════════════════════════════════════════ -->
+  <section class="hero">
+    <div class="container">
+      <div class="row align-items-center g-5">
+
+        <!-- Left: copy -->
+        <div class="col-lg-6">
+          <p class="hero-eyebrow">Est. in Excellence</p>
+          <h1>Liquid History<br />in a Glass</h1>
+          <div class="hero-divider"></div>
+          <p>
+            Step into a world where every bottle tells a story spanning decades.
+            We curate the world's most extraordinary whiskies — each one a
+            testament to the patience of time, the mastery of the distiller,
+            and the alchemy of the cask. These are not merely spirits; they are
+            history made tangible.
+          </p>
+          <a href="collection.html" class="btn-copper mt-3">Explore the Collection</a>
+        </div>
+
+        <!-- Right: image -->
+        <div class="col-lg-6 text-center">
+          <img
+            src="https://images.unsplash.com/photo-1527281400683-1aae777175f8?w=800&q=80&fit=crop"
+            alt="Fine whisky decanter on a dark oak table"
+            class="hero-img"
+          />
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════
+       EDITORIAL CAROUSEL
+  ══════════════════════════════════════════ -->
+  <section style="background: var(--deep-brown); padding: 5rem 0;">
+    <div class="container-fluid px-0">
+
+      <!-- Section header -->
+      <div class="section-header mb-4" style="color: var(--off-white);">
+        <p class="eyebrow" style="color: var(--copper);">Featured Expressions</p>
+        <h2 style="color: var(--off-white);">From the Vault</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <!-- Carousel -->
+      <div
+        id="editorialCarousel"
+        class="carousel carousel-fade slide"
+        data-bs-ride="carousel"
+        data-bs-interval="5000"
+      >
+        <!-- Indicators -->
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#editorialCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#editorialCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+          <button type="button" data-bs-target="#editorialCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+          <button type="button" data-bs-target="#editorialCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
+        </div>
+
+        <!-- Slides -->
+        <div class="carousel-inner">
+
+          <!-- Slide 1 -->
+          <div class="carousel-item active">
+            <img
+              src="https://images.unsplash.com/photo-1569529465841-dfecdab7503b?w=1400&q=80&fit=crop"
+              class="carousel-img d-block w-100"
+              alt="The Macallan 1926 Fine & Rare"
+            />
+            <div class="carousel-caption-custom">
+              <h3>The Macallan 1926 Fine &amp; Rare</h3>
+              <p>Speyside, Scotland · 60 Years Old · £2,100,000</p>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="carousel-item">
+            <img
+              src="https://images.unsplash.com/photo-1516535794938-6063878f08cc?w=1400&q=80&fit=crop"
+              class="carousel-img d-block w-100"
+              alt="Yamazaki 55 Year Old"
+            />
+            <div class="carousel-caption-custom">
+              <h3>Yamazaki 55 Year Old</h3>
+              <p>Japan · 55 Years Old · £450,000</p>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="carousel-item">
+            <img
+              src="https://images.unsplash.com/photo-1547595628-c61a29f496f0?w=1400&q=80&fit=crop"
+              class="carousel-img d-block w-100"
+              alt="Bowmore Black Bowmore 1964"
+            />
+            <div class="carousel-caption-custom">
+              <h3>Bowmore Black Bowmore 1964</h3>
+              <p>Islay, Scotland · 31 Years Old · £40,000</p>
+            </div>
+          </div>
+
+          <!-- Slide 4 -->
+          <div class="carousel-item">
+            <img
+              src="https://images.unsplash.com/photo-1474552226712-ac0f0961a954?w=1400&q=80&fit=crop"
+              class="carousel-img d-block w-100"
+              alt="Karuizawa 1960 52 Year Old"
+            />
+            <div class="carousel-caption-custom">
+              <h3>Karuizawa 1960 52 Year Old</h3>
+              <p>Japan · 52 Years Old · £120,000</p>
+            </div>
+          </div>
+
+        </div><!-- /.carousel-inner -->
+
+        <!-- Prev control -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#editorialCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+
+        <!-- Next control -->
+        <button class="carousel-control-next" type="button" data-bs-target="#editorialCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+
+      </div><!-- /#editorialCarousel -->
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════
+       BOTTLE OF THE MONTH
+  ══════════════════════════════════════════ -->
+  <section class="botm-section">
+    <div class="container">
+
+      <!-- Section header -->
+      <div class="section-header">
+        <p class="eyebrow">Bottle of the Month</p>
+        <h2>The Crown Jewel</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="row align-items-center g-5 mt-2">
+
+        <!-- Left: image -->
+        <div class="col-lg-6">
+          <img
+            src="https://images.unsplash.com/photo-1560512823-829485b8bf24?w=700&q=80&fit=crop"
+            alt="The Macallan 1926 Fine & Rare bottle"
+            class="w-100 rounded"
+            style="height: 480px; object-fit: cover; box-shadow: 0 20px 60px rgba(44,24,16,0.15);"
+          />
+        </div>
+
+        <!-- Right: copy -->
+        <div class="col-lg-6">
+          <p class="hero-eyebrow">The Macallan Distillery · Speyside, Scotland</p>
+          <h2>The Macallan 1926<br />Fine &amp; Rare</h2>
+          <div class="hero-divider"></div>
+
+          <p style="color: var(--saddle);">
+            Distilled in 1926 and matured for six extraordinary decades, The Macallan
+            1926 Fine &amp; Rare is widely regarded as the holy grail of Scotch whisky.
+            Only forty bottles were ever released, each one bearing labels commissioned
+            from artists Peter Blake and Valerio Adami — transforming the bottle itself
+            into a collector's objet d'art.
+          </p>
+          <p style="color: var(--saddle);">
+            On the palate, this legendary dram unfurls layers of dried fruit, dark
+            chocolate, aged leather, and the unmistakable Macallan sherry influence —
+            a harmony forged over sixty years of patient conversation between spirit
+            and cask. To hold a bottle is to hold a piece of history.
+          </p>
+
+          <div class="mt-3 mb-4">
+            <span class="badge-price">£2,100,000</span>
+          </div>
+
+          <a href="tasting.html" class="btn-outline-copper">Read Full Tasting Notes</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════
+       ETHOS STRIP
+  ══════════════════════════════════════════ -->
+  <section class="ethos-strip">
+    <div class="container">
+
+      <blockquote>
+        "The finest whisky is not merely a drink — it is a conversation between
+        the distiller, the cask, and time itself."
+      </blockquote>
+
+      <div class="row g-4">
+
+        <!-- Provenance -->
+        <div class="col-md-4">
+          <div class="ethos-pillar">
+            <i class="bi bi-geo-alt-fill"></i>
+            <h5>Provenance</h5>
+            <p>
+              Every bottle in our vault carries fully documented lineage —
+              distillery of origin, vintage year, cask number, and an unbroken
+              chain of ownership from still to cellar to your hands.
+            </p>
+          </div>
+        </div>
+
+        <!-- Rarity -->
+        <div class="col-md-4">
+          <div class="ethos-pillar">
+            <i class="bi bi-gem"></i>
+            <h5>Rarity</h5>
+            <p>
+              We seek only expressions released in strictly limited quantities —
+              single casks, private releases, and age-statement bottlings whose
+              finite nature ensures they will never be replicated.
+            </p>
+          </div>
+        </div>
+
+        <!-- Connoisseurship -->
+        <div class="col-md-4">
+          <div class="ethos-pillar">
+            <i class="bi bi-award-fill"></i>
+            <h5>Connoisseurship</h5>
+            <p>
+              Each expression is assessed by experienced tasters and independent
+              experts before entering our collection, ensuring only the most
+              remarkable whiskies bear The Whisky Vault hallmark.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════════ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4">
+
+        <!-- Brand + tagline -->
+        <div class="col-lg-4">
+          <p class="footer-brand">THE WHISKY VAULT</p>
+          <p>
+            A curated sanctuary for the world's rarest and most remarkable
+            whiskies. We exist at the intersection of history, craft, and
+            the enduring beauty of liquid time.
+          </p>
+        </div>
+
+        <!-- Navigate -->
+        <div class="col-lg-4">
+          <h6>Navigate</h6>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="collection.html">The Collection</a></li>
+            <li><a href="distilling.html">The Art of Distilling</a></li>
+            <li><a href="tasting.html">Tasting Notes</a></li>
+            <li><a href="rare.html">Rare &amp; Collectable</a></li>
+          </ul>
+        </div>
+
+        <!-- Connoisseurs blurb -->
+        <div class="col-lg-4">
+          <h6>For Connoisseurs Only</h6>
+          <p>
+            The Whisky Vault is a private reference for collectors, investors,
+            and enthusiasts who understand that the finest whiskies transcend
+            mere spirit — they are cultural artefacts, investment-grade assets,
+            and irreplaceable moments of human craft captured in glass and oak.
+          </p>
+          <p style="font-size: 0.78rem; color: rgba(255,248,240,0.45);">
+            Please enjoy responsibly. For those of legal drinking age only.
+          </p>
+        </div>
+
+      </div><!-- /.row -->
+
+      <!-- Footer bottom -->
+      <div class="footer-bottom">
+        <p style="margin: 0;">&copy; 2026 The Whisky Vault. All rights reserved.</p>
+      </div>
+
+    </div>
+  </footer>
+
+
+  <!-- Bootstrap JS bundle (includes Popper) -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc4s9bIOgUxi8T/jzmVUopCDsVp50MobHK3s/zk7Bp1"
+    crossorigin="anonymous"
+  ></script>
+
+</body>
+</html>
