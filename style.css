@@ -6,6 +6,7 @@
   --deep-brown: #2c1810;
   --off-white: #fff8f0;
   --body-text: #3d1c00;
+  --border-warm: #e8d5be;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -38,8 +39,8 @@ h1, h2, h3, h4, h5 { font-family: 'Playfair Display', serif; color: var(--deep-b
 }
 .navbar-whisky .nav-link:hover,
 .navbar-whisky .nav-link.active { color: var(--copper) !important; border-bottom-color: var(--copper); }
-.navbar-toggler { border-color: var(--copper); }
-.navbar-toggler-icon { filter: invert(60%) sepia(60%) saturate(400%) hue-rotate(5deg); }
+.navbar-whisky .navbar-toggler { border-color: var(--copper); }
+.navbar-whisky .navbar-toggler-icon { filter: invert(60%) sepia(60%) saturate(400%) hue-rotate(5deg); }
 
 /* ── Hero ── */
 .hero { background-color: var(--cream); min-height: 75vh; display: flex; align-items: center; padding: 4rem 0; }
@@ -59,14 +60,16 @@ h1, h2, h3, h4, h5 { font-family: 'Playfair Display', serif; color: var(--deep-b
   transition: background-color 0.2s;
 }
 .btn-copper:hover { background-color: var(--saddle); color: var(--off-white); }
+.btn-copper:focus { outline: none; box-shadow: 0 0 0 0.2rem rgba(205,127,50,0.4); }
 .btn-outline-copper {
   border: 1.5px solid var(--copper); color: var(--copper); background: transparent;
   padding: 0.6rem 1.6rem; font-size: 0.8rem; letter-spacing: 2px;
   text-transform: uppercase; font-family: 'Lato', sans-serif; font-weight: 700;
   border-radius: 2px; text-decoration: none; display: inline-block;
-  transition: all 0.2s;
+  transition: background-color 0.2s, color 0.2s, border-color 0.2s;
 }
 .btn-outline-copper:hover { background-color: var(--copper); color: var(--off-white); }
+.btn-outline-copper:focus { outline: none; box-shadow: 0 0 0 0.2rem rgba(205,127,50,0.4); }
 
 /* ── Carousel ── */
 .carousel-img { width: 100%; height: 500px; object-fit: cover; }
@@ -86,7 +89,7 @@ h1, h2, h3, h4, h5 { font-family: 'Playfair Display', serif; color: var(--deep-b
 
 /* ── Whisky card (collection) ── */
 .whisky-card {
-  background: var(--off-white); border: 1px solid #e8d5be; border-radius: 4px;
+  background: var(--off-white); border: 1px solid var(--border-warm); border-radius: 4px;
   overflow: hidden; height: 100%;
   transition: transform 0.2s, box-shadow 0.2s;
 }
@@ -128,11 +131,11 @@ h1, h2, h3, h4, h5 { font-family: 'Playfair Display', serif; color: var(--deep-b
 .timeline-step p { font-size: 0.83rem; color: var(--saddle); }
 
 /* ── Cask cards (distilling) ── */
-.cask-card { background: var(--off-white); border: 1px solid #e8d5be; border-radius: 4px; padding: 1.75rem; height: 100%; }
+.cask-card { background: var(--off-white); border: 1px solid var(--border-warm); border-radius: 4px; padding: 1.75rem; height: 100%; }
 .cask-card h4 { color: var(--copper); font-size: 1.2rem; margin-bottom: 0.3rem; }
 .cask-origin { font-size: 0.7rem; letter-spacing: 2px; text-transform: uppercase; color: var(--saddle); margin-bottom: 0.75rem; }
 .cask-card p { font-size: 0.875rem; }
-.cask-examples { font-size: 0.8rem; font-style: italic; color: var(--saddle); border-top: 1px solid #e8d5be; padding-top: 0.75rem; margin-top: 0.75rem; }
+.cask-examples { font-size: 0.8rem; font-style: italic; color: var(--saddle); border-top: 1px solid var(--border-warm); padding-top: 0.75rem; margin-top: 0.75rem; }
 
 /* ── Tasting accordion ── */
 .accordion-whisky .accordion-button {
@@ -143,13 +146,19 @@ h1, h2, h3, h4, h5 { font-family: 'Playfair Display', serif; color: var(--deep-b
   background-color: var(--cream); color: var(--deep-brown);
   box-shadow: none; border-bottom: 2px solid var(--copper);
 }
+.accordion-whisky .accordion-button:focus {
+  box-shadow: 0 0 0 0.2rem rgba(205,127,50,0.35);
+}
+.accordion-whisky .accordion-button::after {
+  filter: invert(48%) sepia(60%) saturate(400%) hue-rotate(5deg);
+}
 .accordion-whisky .accordion-body { background-color: var(--cream); padding: 1.75rem; }
 .tasting-sub-head {
   font-size: 0.7rem; letter-spacing: 3px; text-transform: uppercase;
   color: var(--copper); margin-bottom: 0.75rem; display: flex; align-items: center; gap: 0.5rem;
 }
 .tasting-notes-list { list-style: none; padding: 0; margin-bottom: 0; }
-.tasting-notes-list li { padding: 0.35rem 0; font-size: 0.9rem; border-bottom: 1px solid #e8d5be; }
+.tasting-notes-list li { padding: 0.35rem 0; font-size: 0.9rem; border-bottom: 1px solid var(--border-warm); }
 .tasting-notes-list li:last-child { border-bottom: none; }
 .finish-length {
   display: inline-block; background: var(--copper); color: var(--off-white);
@@ -171,7 +180,7 @@ h1, h2, h3, h4, h5 { font-family: 'Playfair Display', serif; color: var(--deep-b
 .table-whisky thead th { color: var(--off-white); font-size: 0.72rem; letter-spacing: 2px; text-transform: uppercase; padding: 1rem 1.25rem; border: none; }
 .table-whisky tbody tr:nth-child(odd) { background: var(--cream); }
 .table-whisky tbody tr:nth-child(even) { background: var(--off-white); }
-.table-whisky tbody td { padding: 0.9rem 1.25rem; vertical-align: middle; font-size: 0.875rem; border-color: #e8d5be; }
+.table-whisky tbody td { padding: 0.9rem 1.25rem; vertical-align: middle; font-size: 0.875rem; border-color: var(--border-warm); }
 .rarity-stars { color: var(--copper); }
 .price-up { color: #2a7a2a; font-weight: 700; }
 
@@ -183,7 +192,7 @@ h1, h2, h3, h4, h5 { font-family: 'Playfair Display', serif; color: var(--deep-b
 .above-estimate { font-size: 0.8rem; color: rgba(255,248,240,0.65); }
 
 /* ── Investment tier cards (rare) ── */
-.tier-card { background: var(--off-white); border: 1px solid #e8d5be; border-radius: 4px; padding: 2rem 1.5rem; text-align: center; height: 100%; }
+.tier-card { background: var(--off-white); border: 1px solid var(--border-warm); border-radius: 4px; padding: 2rem 1.5rem; text-align: center; height: 100%; }
 .tier-card.tier-trophy { background: var(--deep-brown); border-color: var(--copper); }
 .tier-card.tier-trophy h4 { color: var(--off-white); }
 .tier-card.tier-trophy p { color: rgba(255,248,240,0.78); }
@@ -192,7 +201,7 @@ h1, h2, h3, h4, h5 { font-family: 'Playfair Display', serif; color: var(--deep-b
 .tier-card h4 { font-size: 1.2rem; margin-bottom: 0.3rem; }
 .tier-price-range { font-size: 1.05rem; color: var(--copper); font-weight: 700; margin-bottom: 1.25rem; }
 .tier-card ul { list-style: none; padding: 0; font-size: 0.85rem; color: var(--body-text); text-align: left; }
-.tier-card li { padding: 0.4rem 0; border-bottom: 1px solid #e8d5be; }
+.tier-card li { padding: 0.4rem 0; border-bottom: 1px solid var(--border-warm); }
 .tier-card li::before { content: "✦ "; color: var(--copper); font-size: 0.6rem; }
 
 /* ── Footer ── */
