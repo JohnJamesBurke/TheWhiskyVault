@@ -227,6 +227,9 @@ h1, h2, h3, h4, h5 { font-family: 'Playfair Display', serif; color: var(--deep-b
 .footer-bottom p { margin: 0; }
 .footer-disclaimer { font-size: 0.78rem; color: rgba(255,248,240,0.45); }
 
+/* ── Collection grid section ── */
+.collection-grid { background-color: var(--cream); }
+
 /* ── Responsive ── */
 @media (max-width: 767px) {
   .hero { min-height: auto; padding: 2.5rem 0; }
