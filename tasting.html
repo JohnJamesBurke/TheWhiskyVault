@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tasting Notes — The Whisky Vault</title>
+
+  <!-- Bootstrap 5.3.3 -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+    crossorigin="anonymous"
+  />
+
+  <!-- Bootstrap Icons 1.11.3 -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+  />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Lato:wght@300;400;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Site styles -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════════
+       STICKY NAVBAR
+  ══════════════════════════════════════════ -->
+  <nav class="navbar navbar-expand-lg navbar-whisky sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">THE WHISKY VAULT</a>
+
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navMenu"
+        aria-controls="navMenu"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="collection.html">The Collection</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="distilling.html">The Art of Distilling</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="tasting.html">Tasting Notes</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="rare.html">Rare &amp; Collectable</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+  <main>
+
+  <!-- ══════════════════════════════════════════
+       INNER HERO
+  ══════════════════════════════════════════ -->
+  <section class="hero-inner">
+    <div class="container">
+      <div class="row align-items-center g-5">
+
+        <!-- Left: copy -->
+        <div class="col-lg-6">
+          <p class="hero-eyebrow">Nose · Palate · Finish</p>
+          <h1>From Nose<br />to Finish</h1>
+          <div class="hero-divider"></div>
+          <p>
+            Tasting whisky is a language learned through patience and curiosity.
+            Each dram speaks first through its nose — layers of aroma that hint
+            at the years spent in oak. Then on the palate, flavour blooms and
+            evolves with every sip. Finally, the finish lingers, sometimes for
+            minutes, telling the quiet conclusion of a story decades in the making.
+            Here we decode that language across six legendary expressions.
+          </p>
+        </div>
+
+        <!-- Right: image -->
+        <div class="col-lg-6 text-center">
+          <img
+            src="https://images.unsplash.com/photo-1474552226712-ac0f0961a954?w=800&q=80&fit=crop"
+            alt="Backlit whisky glass showing amber colour"
+            class="hero-img"
+          />
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════
+       HOW TO TASTE
+  ══════════════════════════════════════════ -->
+  <section class="py-5" style="background-color: var(--off-white);">
+    <div class="container">
+
+      <div class="section-header">
+        <p class="eyebrow">The Technique</p>
+        <h2>How to Taste Whisky</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="row align-items-start g-5">
+
+        <!-- Left: technique text -->
+        <div class="col-lg-7">
+          <p>
+            Begin with the nose. Hold the glass at chest height and allow the
+            vapours to rise gently. Bring the glass slowly towards your face,
+            stopping just short of your nostrils — there is no need to bury
+            your nose inside. Breathe naturally. Let the first impression settle,
+            then return and probe more deeply. Tilt the glass slightly; swirl
+            once. Notice how the aromas shift. At this stage you are cataloguing
+            a whisky's character before a single drop has touched your lips.
+          </p>
+          <p>
+            On the palate, take a small sip and let it wash across the tongue
+            before swallowing. Allow a few seconds for the spirit to coat your
+            mouth fully. Some tasters add a few drops of still water, especially
+            with higher-ABV expressions, which can unlock aromas and soften the
+            alcohol heat, allowing subtler notes — floral, waxy, coastal — to
+            emerge from hiding. After swallowing, exhale slowly through the
+            nose; this retro-nasal step often reveals an entirely new dimension.
+            The finish is what lingers: the drying oak tannins, the fading
+            sweetness, the final impression a whisky chooses to leave you with.
+            It is, in many ways, the truest measure of quality.
+          </p>
+        </div>
+
+        <!-- Right: flavour categories card -->
+        <div class="col-lg-5">
+          <div style="background:var(--cream);border:1px solid var(--border-warm, #e8d5be);border-radius:4px;padding:1.5rem;">
+            <h5 class="mb-3">Flavour Categories</h5>
+            <div class="d-flex flex-wrap gap-2">
+              <span class="badge-age">Fruity</span>
+              <span class="badge-age">Floral</span>
+              <span class="badge-age">Peaty</span>
+              <span class="badge-age">Spicy</span>
+              <span class="badge-age">Woody</span>
+              <span class="badge-age">Sweet</span>
+              <span class="badge-age">Nutty</span>
+              <span class="badge-age">Coastal</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════
+       TASTING NOTES ACCORDION
+  ══════════════════════════════════════════ -->
+  <section class="py-5" style="background-color: var(--cream);">
+    <div class="container">
+
+      <div class="section-header">
+        <p class="eyebrow">The Six Bottles</p>
+        <h2>Tasting Notes</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="accordion accordion-whisky" id="tastingAccordion">
+
+        <!-- ── Whisky 1: The Macallan 1926 Fine & Rare ── -->
+        <div class="accordion-item border-0 mb-3">
+          <h2 class="accordion-header" id="heading1">
+            <button
+              class="accordion-button"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#note1"
+              aria-expanded="true"
+              aria-controls="note1"
+            >
+              <span class="me-auto">The Macallan 1926 Fine &amp; Rare &nbsp;🏴󠁧󠁢󠁳󠁣󠁴󠁿</span>
+              <span class="score-badge ms-3">99/100</span>
+            </button>
+          </h2>
+          <div
+            id="note1"
+            class="accordion-collapse collapse show"
+            aria-labelledby="heading1"
+            data-bs-parent="#tastingAccordion"
+          >
+            <div class="accordion-body">
+              <div class="row g-4">
+
+                <!-- Nose -->
+                <div class="col-md-4">
+                  <p class="tasting-sub-head"><i class="bi bi-droplet-half"></i> Nose</p>
+                  <ul class="tasting-notes-list">
+                    <li>Dried fruits — fig, Medjool date, sultana</li>
+                    <li>Dark chocolate and bitter orange peel</li>
+                    <li>Worn leather and aged mahogany</li>
+                    <li>Faint cigar box and Moroccan spice</li>
+                  </ul>
+                </div>
+
+                <!-- Palate -->
+                <div class="col-md-4">
+                  <p class="tasting-sub-head"><i class="bi bi-cup-hot"></i> Palate</p>
+                  <ul class="tasting-notes-list">
+                    <li>Rich Oloroso Sherry — sultanas, raisin</li>
+                    <li>Beeswax and dark treacle</li>
+                    <li>Cinnamon bark and all-spice</li>
+                    <li>Deep tobacco and old leather</li>
+                  </ul>
+                </div>
+
+                <!-- Finish -->
+                <div class="col-md-4">
+                  <p class="tasting-sub-head"><i class="bi bi-stars"></i> Finish</p>
+                  <span class="finish-length">Exceptional</span>
+                  <p class="mt-2">Endless. Dark dried fruit gives way to bitter chocolate, drying oak tannins and a warmth that lingers for many minutes.</p>
+                </div>
+
+              </div><!-- /.row -->
+
+              <div class="mt-3">
+                <span class="meta-pill">60 Years Old</span>
+                <span class="meta-pill">Speyside, Scotland</span>
+                <span class="meta-pill">Sherry Butt</span>
+                <span class="meta-pill">43% ABV</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ── Whisky 2: Yamazaki 55 Year Old ── -->
+        <div class="accordion-item border-0 mb-3">
+          <h2 class="accordion-header" id="heading2">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#note2"
+              aria-expanded="false"
+              aria-controls="note2"
+            >
+              <span class="me-auto">Yamazaki 55 Year Old &nbsp;🇯🇵</span>
+              <span class="score-badge ms-3">98/100</span>
+            </button>
+          </h2>
+          <div
+            id="note2"
+            class="accordion-collapse collapse"
+            aria-labelledby="heading2"
+            data-bs-parent="#tastingAccordion"
+          >
+            <div class="accordion-body">
+              <div class="row g-4">
+
+                <!-- Nose -->
+                <div class="col-md-4">
+                  <p class="tasting-sub-head"><i class="bi bi-droplet-half"></i> Nose</p>
+                  <ul class="tasting-notes-list">
+                    <li>Sandalwood and aged Mizunara oak</li>
+                    <li>Candied yuzu and dried mango</li>
+                    <li>White jasmine blossom</li>
+                    <li>Delicate incense and sweet cedar</li>
+                  </ul>
+                </div>
+
+                <!-- Palate -->
+                <div class="col-md-4">
+                  <p class="tasting-sub-head"><i class="bi bi-cup-hot"></i> Palate</p>
+                  <ul class="tasting-notes-list">
+                    <li>White peach and caramelised vanilla</li>
+                    <li>Cardamom and star anise</li>
+                    <li>Silky coconut and toasted oak</li>
+                    <li>Gentle smoke rising at the back</li>
+                  </ul>
+                </div>
+
+                <!-- Finish -->
+                <div class="col-md-4">
+                  <p class="tasting-sub-head"><i class="bi bi-stars"></i> Finish</p>
+                  <span class="finish-length">Very Long</span>
+                  <p class="mt-2">Extraordinarily elegant — delicate oak spice, exotic fruit, and a fading whisper of Mizunara incense.</p>
+                </div>
+
+              </div><!-- /.row -->
+
+              <div class="mt-3">
+                <span class="meta-pill">55 Years Old</span>
+                <span class="meta-pill">Osaka, Japan</span>
+                <span class="meta-pill">Mizunara Oak</span>
+                <span class="meta-pill">43% ABV</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ── Whisky 3: Bowmore Black Bowmore 1964 ── -->
+        <div class="accordion-item border-0 mb-3">
+          <h2 class="accordion-header" id="heading3">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#note3"
+              aria-expanded="false"
+              aria-controls="note3"
+            >
+              <span class="me-auto">Bowmore Black Bowmore 1964 &nbsp;🏴󠁧󠁢󠁳󠁣󠁴󠁿</span>
+              <span class="score-badge ms-3">97/100</span>
+            </button>
+          </h2>
+          <div
+            id="note3"
+            class="accordion-collapse collapse"
+            aria-labelledby="heading3"
+            data-bs-parent="#tastingAccordion"
+          >
+            <div class="accordion-body">
+              <div class="row g-4">
+
+                <!-- Nose -->
+                <div class="col-md-4">
+                  <p class="tasting-sub-head"><i class="bi bi-droplet-half"></i> Nose</p>
+                  <ul class="tasting-notes-list">
+                    <li>Sea salt and Atlantic brine</li>
+                    <li>Rich dark chocolate and espresso</li>
+                    <li>Medicinal coastal peat smoke</li>
+                    <li>Black cherry and aged leather</li>
+                  </ul>
+                </div>
+
+                <!-- Palate -->
+                <div class="col-md-4">
+                  <p class="tasting-sub-head"><i class="bi bi-cup-hot"></i> Palate</p>
+                  <ul class="tasting-notes-list">
+                    <li>Intense, warming Islay peat</li>
+                    <li>Bitter orange marmalade</li>
+                    <li>Coconut oil and dark truffle</li>
+                    <li>Iodine and antique furniture wax</li>
+                  </ul>
+                </div>
+
+                <!-- Finish -->
+                <div class="col-md-4">
+                  <p class="tasting-sub-head"><i class="bi bi-stars"></i> Finish</p>
+                  <span class="finish-length">Long</span>
+                  <p class="mt-2">Medicinal smoke persists alongside dark berry sweetness and a final wave of salty sea air.</p>
+                </div>
+
+              </div><!-- /.row -->
+
+              <div class="mt-3">
+                <span class="meta-pill">31 Years Old</span>
+                <span class="meta-pill">Islay, Scotland</span>
+                <span class="meta-pill">Sherry Butt</span>
+                <span class="meta-pill">49.9% ABV</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ── Whisky 4: Karuizawa 1960 52 Year Old ── -->
+        <div class="accordion-item border-0 mb-3">
+          <h2 class="accordion-header" id="heading4">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#note4"
+              aria-expanded="false"
+              aria-controls="note4"
+            >
+              <span class="me-auto">Karuizawa 1960 52 Year Old &nbsp;🇯🇵</span>
+              <span class="score-badge ms-3">97/100</span>
+            </button>
+          </h2>
+          <div
+            id="note4"
+            class="accordion-collapse collapse"
+            aria-labelledby="heading4"
+            data-bs-parent="#tastingAccordion"
+          >
+            <div class="accordion-body">
+              <div class="row g-4">
+
+                <!-- Nose -->
+                <div class="col-md-4">
+                  <p class="tasting-sub-head"><i class="bi bi-droplet-half"></i> Nose</p>
+                  <ul class="tasting-notes-list">
+                    <li>Ancient Sherry cask — raisin, walnut</li>
+                    <li>Dried rose petals and dark plum</li>
+                    <li>Leather-bound books and camphor</li>
+                    <li>Rich beef jus and umami depth</li>
+                  </ul>
+                </div>
+
+                <!-- Palate -->
+                <div class="col-md-4">
+                  <p class="tasting-sub-head"><i class="bi bi-cup-hot"></i> Palate</p>
+                  <ul class="tasting-notes-list">
+                    <li>Prune and soy caramel</li>
+                    <li>Clove, nutmeg and star anise</li>
+                    <li>Sandalwood and dark miso</li>
+                    <li>Tar, liquorice and bitter orange</li>
+                  </ul>
+                </div>
+
+                <!-- Finish -->
+                <div class="col-md-4">
+                  <p class="tasting-sub-head"><i class="bi bi-stars"></i> Finish</p>
+                  <span class="finish-length">Very Long</span>
+                  <p class="mt-2">Deeply warming with persistent spice. A ghost distillery's final gift — impossible to replicate, irreplaceable once gone.</p>
+                </div>
+
+              </div><!-- /.row -->
+
+              <div class="mt-3">
+                <span class="meta-pill">52 Years Old</span>
+                <span class="meta-pill">Nagano, Japan</span>
+                <span class="meta-pill">Sherry Butt</span>
+                <span class="meta-pill">52.1% ABV</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ── Whisky 5: The Dalmore 62 Year Old Trinitas ── -->
+        <div class="accordion-item border-0 mb-3">
+          <h2 class="accordion-header" id="heading5">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#note5"
+              aria-expanded="false"
+              aria-controls="note5"
+            >
+              <span class="me-auto">The Dalmore 62 Year Old Trinitas &nbsp;🏴󠁧󠁢󠁳󠁣󠁴󠁿</span>
+              <span class="score-badge ms-3">96/100</span>
+            </button>
+          </h2>
+          <div
+            id="note5"
+            class="accordion-collapse collapse"
+            aria-labelledby="heading5"
+            data-bs-parent="#tastingAccordion"
+          >
+            <div class="accordion-body">
+              <div class="row g-4">
+
+                <!-- Nose -->
+                <div class="col-md-4">
+                  <p class="tasting-sub-head"><i class="bi bi-droplet-half"></i> Nose</p>
+                  <ul class="tasting-notes-list">
+                    <li>Dark chocolate and orange truffle</li>
+                    <li>Fresh pine resin and old oak</li>
+                    <li>Dried fig and warm toffee</li>
+                    <li>Subtle Highland peat smoke</li>
+                  </ul>
+                </div>
+
+                <!-- Palate -->
+                <div class="col-md-4">
+                  <p class="tasting-sub-head"><i class="bi bi-cup-hot"></i> Palate</p>
+                  <ul class="tasting-notes-list">
+                    <li>Mahogany richness and plum pudding</li>
+                    <li>Preserved ginger and dark cherry</li>
+                    <li>Espresso and bittersweet marmalade</li>
+                    <li>Deep winter spice and clove</li>
+                  </ul>
+                </div>
+
+                <!-- Finish -->
+                <div class="col-md-4">
+                  <p class="tasting-sub-head"><i class="bi bi-stars"></i> Finish</p>
+                  <span class="finish-length">Exceptional</span>
+                  <p class="mt-2">Warming, spiced, and extraordinarily complex. Vanilla and oak tannins linger alongside dark fruit for many long minutes.</p>
+                </div>
+
+              </div><!-- /.row -->
+
+              <div class="mt-3">
+                <span class="meta-pill">62 Years Old</span>
+                <span class="meta-pill">Highlands, Scotland</span>
+                <span class="meta-pill">Multi-cask</span>
+                <span class="meta-pill">42% ABV</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ── Whisky 6: Midleton Very Rare Silent Distillery Ch.1 ── -->
+        <div class="accordion-item border-0 mb-3">
+          <h2 class="accordion-header" id="heading6">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#note6"
+              aria-expanded="false"
+              aria-controls="note6"
+            >
+              <span class="me-auto">Midleton Very Rare Silent Distillery Ch.1 &nbsp;🇮🇪</span>
+              <span class="score-badge ms-3">95/100</span>
+            </button>
+          </h2>
+          <div
+            id="note6"
+            class="accordion-collapse collapse"
+            aria-labelledby="heading6"
+            data-bs-parent="#tastingAccordion"
+          >
+            <div class="accordion-body">
+              <div class="row g-4">
+
+                <!-- Nose -->
+                <div class="col-md-4">
+                  <p class="tasting-sub-head"><i class="bi bi-droplet-half"></i> Nose</p>
+                  <ul class="tasting-notes-list">
+                    <li>Honeysuckle and meadow flowers</li>
+                    <li>Vanilla cream and barley sugar</li>
+                    <li>Green apple and ripe Conference pear</li>
+                    <li>Light toasted oak and coconut</li>
+                  </ul>
+                </div>
+
+                <!-- Palate -->
+                <div class="col-md-4">
+                  <p class="tasting-sub-head"><i class="bi bi-cup-hot"></i> Palate</p>
+                  <ul class="tasting-notes-list">
+                    <li>Smooth triple-distilled Irish character</li>
+                    <li>Vanilla custard and ripe pear</li>
+                    <li>Gentle toasted oak spice</li>
+                    <li>Meadow grass and cereal sweetness</li>
+                  </ul>
+                </div>
+
+                <!-- Finish -->
+                <div class="col-md-4">
+                  <p class="tasting-sub-head"><i class="bi bi-stars"></i> Finish</p>
+                  <span class="finish-length">Long</span>
+                  <p class="mt-2">Medium-long, clean and elegantly sweet. Vanilla fades to a gentle cereal note — the very definition of Irish whiskey grace.</p>
+                </div>
+
+              </div><!-- /.row -->
+
+              <div class="mt-3">
+                <span class="meta-pill">45 Years Old</span>
+                <span class="meta-pill">Cork, Ireland</span>
+                <span class="meta-pill">Ex-Bourbon</span>
+                <span class="meta-pill">48.5% ABV</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /#tastingAccordion -->
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════
+       FOOD PAIRING STRIP
+  ══════════════════════════════════════════ -->
+  <section class="pairing-strip">
+    <div class="container">
+
+      <div class="section-header section-header--dark">
+        <p class="eyebrow">At the Table</p>
+        <h2>Food Pairings</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="row g-4">
+
+        <div class="col-md-4">
+          <div class="pairing-card">
+            <i class="bi bi-star-fill"></i>
+            <h5>Dark Chocolate (70%+)</h5>
+            <p>The bittersweet intensity of dark chocolate mirrors the dried fruit and tannin character of Sherry-aged whiskies. Best with: Macallan 1926, Karuizawa 1960.</p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="pairing-card">
+            <i class="bi bi-fish"></i>
+            <h5>Cold-Smoked Salmon</h5>
+            <p>The oily richness of smoked salmon complements the coastal peat and brine of Islay whiskies. Best with: Bowmore Black Bowmore 1964.</p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="pairing-card">
+            <i class="bi bi-egg-fried"></i>
+            <h5>Aged Comté or Cheddar</h5>
+            <p>The crystalline, nutty richness of aged hard cheese softens tannins and brings out vanilla and caramel notes. Best with: Yamazaki 55, Midleton Silent Distillery.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  </main>
+
+  <!-- ══════════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════════ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4">
+
+        <!-- Brand + tagline -->
+        <div class="col-lg-4">
+          <p class="footer-brand">THE WHISKY VAULT</p>
+          <p>
+            A curated sanctuary for the world's rarest and most remarkable
+            whiskies. We exist at the intersection of history, craft, and
+            the enduring beauty of liquid time.
+          </p>
+        </div>
+
+        <!-- Navigate -->
+        <div class="col-lg-4">
+          <h6>Navigate</h6>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="collection.html">The Collection</a></li>
+            <li><a href="distilling.html">The Art of Distilling</a></li>
+            <li><a href="tasting.html">Tasting Notes</a></li>
+            <li><a href="rare.html">Rare &amp; Collectable</a></li>
+          </ul>
+        </div>
+
+        <!-- Connoisseurs blurb -->
+        <div class="col-lg-4">
+          <h6>For Connoisseurs Only</h6>
+          <p>
+            The Whisky Vault is a private reference for collectors, investors,
+            and enthusiasts who understand that the finest whiskies transcend
+            mere spirit — they are cultural artefacts, investment-grade assets,
+            and irreplaceable moments of human craft captured in glass and oak.
+          </p>
+          <p class="footer-disclaimer">
+            Please enjoy responsibly. For those of legal drinking age only.
+          </p>
+        </div>
+
+      </div><!-- /.row -->
+
+      <!-- Footer bottom -->
+      <div class="footer-bottom">
+        <p>&copy; 2026 The Whisky Vault. All rights reserved.</p>
+      </div>
+
+    </div>
+  </footer>
+
+
+  <!-- Bootstrap JS bundle (includes Popper) -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc4s9bIOgUxi8T/jzmVUopCDsVp50MobHK3s/zk7Bp1p"
+    crossorigin="anonymous"
+  ></script>
+
+</body>
+</html>
