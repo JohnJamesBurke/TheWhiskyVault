@@ -141,6 +141,10 @@ h1, h2, h3, h4, h5 { font-family: 'Playfair Display', serif; color: var(--deep-b
 .timeline-step h5 { font-size: 1rem; margin-bottom: 0.4rem; }
 .timeline-step p { font-size: 0.83rem; color: var(--saddle); }
 
+/* ── Section backgrounds (distilling) ── */
+.process-section { background-color: var(--off-white); }
+.cask-section { background-color: var(--cream); }
+
 /* ── Cask cards (distilling) ── */
 .cask-card { background: var(--off-white); border: 1px solid var(--border-warm); border-radius: 4px; padding: 1.75rem; height: 100%; }
 .cask-card h4 { color: var(--copper); font-size: 1.2rem; margin-bottom: 0.3rem; }
