@@ -21,7 +21,12 @@ body {
 h1, h2, h3, h4, h5 { font-family: 'Playfair Display', serif; color: var(--deep-brown); }
 
 /* ── Navbar ── */
-.navbar-whisky { background-color: var(--deep-brown); }
+.navbar-whisky {
+  background-color: var(--deep-brown);
+  padding-top: 1.25rem;
+  padding-bottom: 1.25rem;
+  min-height: 80px;
+}
 .navbar-whisky .navbar-brand {
   font-family: 'Playfair Display', serif;
   color: var(--copper) !important;
@@ -234,6 +239,61 @@ h1, h2, h3, h4, h5 { font-family: 'Playfair Display', serif; color: var(--deep-b
 /* ── Collection grid section ── */
 .collection-grid { background-color: var(--cream); }
 
+/* ── Hero Carousel (full-page) ── */
+.hero-carousel { position: relative; }
+.hero-carousel-img {
+  display: block;
+  width: 100%;
+  height: calc(100vh - 60px);
+  min-height: 500px;
+  object-fit: cover;
+  object-position: center;
+}
+.hero-carousel-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(110deg, rgba(44,24,16,0.83) 0%, rgba(44,24,16,0.52) 55%, rgba(44,24,16,0.15) 100%);
+  pointer-events: none;
+}
+.hero-carousel-content {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  z-index: 2;
+  padding: 3rem 0;
+  pointer-events: none;
+}
+.hero-carousel-content a,
+.hero-carousel-content button { pointer-events: auto; }
+.hero-carousel-content h1 { color: var(--off-white); font-size: clamp(2rem, 5vw, 3.8rem); line-height: 1.1; margin-bottom: 1.5rem; }
+.hero-carousel-content h2 { color: var(--off-white); font-size: clamp(1.8rem, 4vw, 3.2rem); line-height: 1.1; margin-bottom: 1rem; }
+.hero-carousel-content .hero-eyebrow { color: var(--copper); margin-bottom: 1rem; }
+.hero-carousel-content .hero-desc { color: rgba(255,248,240,0.87); max-width: 520px; font-size: 1rem; }
+.badge-price-hero {
+  display: inline-block;
+  background: var(--copper);
+  color: var(--off-white);
+  font-family: 'Playfair Display', serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  padding: 0.35rem 1rem;
+  border-radius: 2px;
+  margin-bottom: 1.25rem;
+}
+.hero-carousel .carousel-indicators [data-bs-target] {
+  width: 28px;
+  height: 3px;
+  background-color: var(--off-white);
+  background-clip: padding-box;
+  opacity: 0.5;
+  border-radius: 0;
+}
+.hero-carousel .carousel-indicators .active {
+  opacity: 1;
+  background-color: var(--copper);
+}
+
 /* ── Responsive ── */
 @media (max-width: 767px) {
   .hero { min-height: auto; padding: 2.5rem 0; }
@@ -241,4 +301,9 @@ h1, h2, h3, h4, h5 { font-family: 'Playfair Display', serif; color: var(--deep-b
   .hero-img { height: 280px; }
   .carousel-img { height: 260px; }
   .section-header h2 { font-size: 1.7rem; }
+  .hero-carousel-img { height: calc(100vh - 56px); min-height: 420px; }
+  .hero-carousel-overlay { background: rgba(44,24,16,0.70); }
+  .hero-carousel-content h1 { font-size: 2rem; }
+  .hero-carousel-content h2 { font-size: 1.8rem; }
+  .hero-carousel-content .hero-desc { max-width: 100%; }
 }
